@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanilla SPA Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Vanilla<span>SPA</span></div>
+    <nav>
+      <a href="/" data-link>Home</a>
+      <a href="/users" data-link>Users</a>
+      <a href="/posts" data-link>Posts</a>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- Router injects page content here -->
+  </main>
+
+  <footer class="site-footer">
+    <p>Static &middot; Serverless &middot; No build step</p>
+  </footer>
+
+  <!-- Native ES modules — no bundler required -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
